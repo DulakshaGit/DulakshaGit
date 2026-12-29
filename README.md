@@ -12,7 +12,7 @@ A web app that says if a place in Sri Lanka is good to visit in your month, **an
 - An AI model gives the advice, and SHAP explains the reasons
 - Plans a trip by month, days, interests and ticket budget
 
-**[See the code →](https://github.com/DulakshaGit/smarttrip-lanka)**
+**[Open the app →](https://smarttrip-lanka-ai.streamlit.app)** &nbsp;·&nbsp; [See the code](https://github.com/DulakshaGit/smarttrip-lanka)
 
 ## 🛠️ What I use
 
